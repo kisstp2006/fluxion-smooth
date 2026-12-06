@@ -9,19 +9,19 @@
     .dependencies = .{
         // Matrices and vectors: the jitter's projection.
         .fluxion_math = .{
-            .url = "git+https://github.com/kisstp2006/fluxion-math#f66b501c26afc66cbfd3a039222d21d8a0aedfa8",
-            .hash = "fluxion_math-0.3.0-dfpZBebsBwChI84wBiqg5vGYW6RMxVCFWu1pBL0xHex4",
+            .url = "git+https://github.com/kisstp2006/fluxion-math#3e12667ebdf0a99269350b19272c6b97c0b5e963",
+            .hash = "fluxion_math-0.3.0-dfpZBTnCCAA0ZMzOjotFT1kwTIpSdK7Xgm9XZV0gf9of",
         },
         // For the tests only: the shader parts compiled for every backend,
         // and the GPU side built over a device that draws nothing. A program
         // builds `src/render/rhi.zig` with its own.
         .fluxion_shader = .{
-            .url = "git+https://github.com/kisstp2006/fluxion-shader#2c6ebd40c82cbe18d118a4996bc6fdc69927cfdc",
-            .hash = "fluxion_shader-0.2.1-FqFMErMrCADRWA_2-yZyUyJepVkybPNiuhJPE6wZWX9j",
+            .url = "git+https://github.com/kisstp2006/fluxion-shader#358f5df025dc103069a2775fba2d77a718de5e00",
+            .hash = "fluxion_shader-0.2.1-FqFMEjUmCQD2SIF40cxcfNAobWcdJxfrlPQ478cJMxnG",
         },
         .fluxion_rhi = .{
-            .url = "git+https://github.com/kisstp2006/fluxion-rhi#0af6e2f09a58728859523e8e51106b7cc6c8b393",
-            .hash = "fluxion_rhi-0.2.3--pvwD7S2EQCCa6c5xzZ5osqU-LHP41yZv98qCyQbi2E7",
+            .url = "git+https://github.com/kisstp2006/fluxion-rhi#670f0eddebf1434802eac518c4a2f8ec21054192",
+            .hash = "fluxion_rhi-0.2.3--pvwDx9cEwAeUJn-FVfzUoG-8emf6U5gUkzIJgXoz7s9",
         },
     },
     .paths = .{
