@@ -51,6 +51,32 @@ pub fn build(b: *std.Build) void {
     make.addArg("src/blue_noise.bin");
     b.step("blue-noise", "Make the blue noise texture again, into src/blue_noise.bin").dependOn(&make.step);
 
+    // `zig build bench [-- --out smooth.json]`: the CPU side timed - jitter,
+    // noise, the history tracker and the blue noise maker. Always optimised,
+    // fluxion_math included: a debug build's timings say nothing.
+    const bench_optimize: std.lang.Optimize = if (optimize == .debug) .fast else optimize;
+    const bench_math = b.dependency("fluxion_math", .{ .target = target, .optimize = bench_optimize }).module("fluxion_math");
+    const bench = b.addExecutable(.{
+        .name = "fluxion-smooth-bench",
+        .root_module = b.createModule(.{
+            .root_source_file = b.path("bench/bench.zig"),
+            .target = target,
+            .optimize = bench_optimize,
+            .imports = &.{
+                .{ .name = "fluxion_smooth", .module = b.createModule(.{
+                    .root_source_file = b.path("src/root.zig"),
+                    .target = target,
+                    .optimize = bench_optimize,
+                    .imports = &.{.{ .name = "fluxion_math", .module = bench_math }},
+                }) },
+                .{ .name = "fluxion_math", .module = bench_math },
+            },
+        }),
+    });
+    const run_bench = b.addRunArtifact(bench);
+    run_bench.addPassthruArgs();
+    b.step("bench", "Time jitter, noise, the history tracker and the blue noise maker").dependOn(&run_bench.step);
+
     const docs_lib = b.addLibrary(.{ .name = "fluxion-smooth", .root_module = mod });
     const install_docs = b.addInstallDirectory(.{
         .source_dir = docs_lib.getEmittedDocs(),

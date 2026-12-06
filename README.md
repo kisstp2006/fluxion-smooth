@@ -43,6 +43,7 @@ A part reads no block of its own. A part that reads a texture is made for the te
 ```bash
 zig build test        # the tests, including every part compiled for every backend
 zig build blue-noise  # src/blue_noise.bin made again
+zig build bench       # the CPU side timed (-- --out smooth.json writes fluxion-bench-v1)
 zig build docs
 ```
 
