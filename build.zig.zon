@@ -2,33 +2,42 @@
 
 .{
     .name = .fluxion_smooth,
-    .version = "0.1.0",
+    .version = "0.2.0",
     .minimum_zig_version = "0.17.0",
     .fingerprint = 0xb3d123f40e189cf5,
-    // Each at the commit the engine pins, so a program gets one copy of it.
     .dependencies = .{
-        // Matrices and vectors: the jitter's projection.
+        // fluxion_basics.h: the export macros, and a browser build's stand-ins
+        // for a C library.
+        .fluxion_foundation = .{
+            .url = "git+https://github.com/kisstp2006/fluxion-foundation#e6d840da6883e2604f55a140177b3cc8814498c1",
+            .hash = "fluxion_foundation-0.1.0-mkzx8FxDAAC21koYy6Gfa0wpFwQV0-8AuOrBLZsegVpZ",
+        },
+        // fx_math_mat4 and its multiply, inline from the header: the jitter's
+        // projection.
         .fluxion_math = .{
             .url = "git+https://github.com/kisstp2006/fluxion-math#a62db408cbf4ac095601b93e62e50bb9946c1383",
             .hash = "fluxion_math-0.3.0-dfpZBVvICQBESX_Kxz_h8DUuja5rMYIqvS1R6aRafUf8",
         },
-        // For the tests only: the shader parts compiled for every backend,
-        // and the GPU side built over a device that draws nothing. A program
-        // builds `src/render/rhi.zig` with its own.
+        // For the tests only: the shader parts compiled for every backend, and
+        // the histories on a device that draws nothing.
         .fluxion_shader = .{
             .url = "git+https://github.com/kisstp2006/fluxion-shader#6eb6b8276a53df86baa0b70640d7dff78ce5441d",
             .hash = "fluxion_shader-0.2.1-FqFMEgw0CADXGFKx6khteX9i7JPlaVX2tEozxq-N0lMX",
+            .lazy = true,
         },
         .fluxion_rhi = .{
-            .url = "git+https://github.com/kisstp2006/fluxion-rhi#7f7d1cbebf17b2179ee9f8fff745324feb3c4b52",
-            .hash = "fluxion_rhi-0.2.3--pvwDx9cEwD0zkXmSAeRc3_q57qtKviE9prc8zzEt7YM",
+            .url = "git+https://github.com/kisstp2006/fluxion-rhi#59c45ea67807cf47918e7d32fe5eaab1a5052ca7",
+            .hash = "fluxion_rhi-0.3.0--pvwDxSZDAB7kGSyQldkyj0uzJbreEx7_iaKkXijawJJ",
+            .lazy = true,
         },
     },
     .paths = .{
         "build.zig",
         "build.zig.zon",
-        "src",
-        "tools",
+        "Code",
+        "Data",
+        "Tools",
+        "UnitTests",
         "README.md",
         "LICENSE",
     },

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackageId>Fluxion.Smooth</PackageId>
+    <Version>0.2.0</Version>
+    <Description>C# layer over the Fluxion Smooth C core: jitter, interleaved gradient and blue noise, the history tracker and pairs, and the shader parts of temporal antialiasing, upscaling, gathering and à-trous filtering.</Description>
+    <!-- Where the shared library is: `zig build native` puts it in zig-out/bin (Windows) or zig-out/lib. -->
+    <FluxionSmoothNativeDir Condition="'$(FluxionSmoothNativeDir)' == '' and '$(OS)' == 'Windows_NT'">$(MSBuildThisFileDirectory)../../../../../zig-out/bin</FluxionSmoothNativeDir>
+    <FluxionSmoothNativeDir Condition="'$(FluxionSmoothNativeDir)' == ''">$(MSBuildThisFileDirectory)../../../../../zig-out/lib</FluxionSmoothNativeDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="$(FluxionSmoothNativeDir)/*fluxion_smooth.so;$(FluxionSmoothNativeDir)/*fluxion_smooth.dylib;$(FluxionSmoothNativeDir)/*fluxion_smooth.dll"
+          Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
