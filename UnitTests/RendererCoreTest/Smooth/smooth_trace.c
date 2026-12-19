@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The Zig library's answers replayed: what Tools/trace.zig in the last Zig
  * version wrote, in the same order, compared word for word. */
 #include "smooth_tests.h"

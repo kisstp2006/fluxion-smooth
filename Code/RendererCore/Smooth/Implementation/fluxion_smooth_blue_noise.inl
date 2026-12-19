@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The blue noise, 64 by 64 bytes row by row: what fx_smooth_make_blue_noise(64, 1)
  * makes. Written by `zig build blue-noise`; not by hand. */
 154,8,188,25,95,45,178,149,12,119,77,57,127,33,80,215,49,235,12,146,255,26,133,4,51,214,31,182,105,22,70,178,

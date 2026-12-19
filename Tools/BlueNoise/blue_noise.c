@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: CC0-1.0 */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The blue noise made again, into the .inl the core includes:
  *
  *   zig build blue-noise */
@@ -12,7 +12,7 @@ int main(int argc, char **argv) {
         return fprintf(stderr, "usage: blue_noise <out.inl>\n"), 1;
     FILE *f = fopen(argv[1], "wb");
     if (!f) return fprintf(stderr, "%s could not be written\n", argv[1]), 1;
-    fputs("/* SPDX-License-Identifier: BSD-2-Clause */\n"
+    fputs("/* SPDX-License-Identifier: MIT OR Apache-2.0 */\n"
           "/* The blue noise, 64 by 64 bytes row by row: what fx_smooth_make_blue_noise(64, 1)\n"
           " * makes. Written by `zig build blue-noise`; not by hand. */\n",
           f);

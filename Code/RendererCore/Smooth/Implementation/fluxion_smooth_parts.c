@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The shader side, in Fluxion Shader's language. A part reads no block of its
  * own: what it needs is given as arguments; one that reads a texture is made
  * from a template for the textures the program names, `@` and a letter

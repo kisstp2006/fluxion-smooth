@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* What each view saw last frame. A frame has a handful of views - a camera,
  * shadow cascades, a probe, an editor's viewport - so they are found by a
  * scan of their keys, kept apart from the rest to read in one go. */

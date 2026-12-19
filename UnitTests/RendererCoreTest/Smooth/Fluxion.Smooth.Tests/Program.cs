@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: BSD-2-Clause
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // The C# layer against the C core: layouts, jitter, noise, the tracker, the
 // histories on textures of the test's own, the shader parts, and the Zig
 // library's trace replayed from C#. Run with `zig build test-managed`.

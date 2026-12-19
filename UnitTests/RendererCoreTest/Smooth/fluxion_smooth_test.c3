@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // The C3 module against the C core: jitter, noise, the tracker, the
 // histories with textures of the test's own, and the shader parts. Run with
 // `zig build test-c3 -Dc3c=<path to c3c>`.

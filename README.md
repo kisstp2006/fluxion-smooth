@@ -98,4 +98,4 @@ The Zig API (`src/`) was replaced by this C core on 2026-12-08. A Zig program us
 
 ## License
 
-BSD-2-Clause. See [LICENSE](LICENSE).
+MIT OR Apache-2.0, at your option. See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).

@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: CC0-1.0 */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The CPU side of the smoothing pieces, timed: what a frame asks of them
  * before it draws, and the blue noise maker.
  *

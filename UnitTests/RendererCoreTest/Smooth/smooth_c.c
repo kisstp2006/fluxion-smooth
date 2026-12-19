@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The C API from C: what the Zig library's tests asked, the trace it wrote,
  * the shader parts compiled, and the histories on Fluxion RHI. Run with the
  * trace's path. */

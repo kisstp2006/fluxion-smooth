@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 #ifndef FLUXION_SMOOTH_RHI_H
 #define FLUXION_SMOOTH_RHI_H
 

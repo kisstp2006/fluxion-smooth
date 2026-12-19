@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* Every part put into one shader that calls each of them, compiled by Fluxion
  * Shader for every backend it writes. */
 #include "smooth_tests.h"

@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The blue noise, and how it is made: void-and-cluster (Ulichney, 1993) on a
  * torus, so the pattern tiles. The numbers are the Zig library's to the bit:
  * the same pixels drawn from the same Xoshiro256++, the same Gaussian, the

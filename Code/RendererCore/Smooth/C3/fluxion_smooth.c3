@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT OR Apache-2.0
 <*
  Fluxion Smooth for C3: jitter, noise, the history tracker and pairs, and the
  shader parts of temporal smoothing, through its C core (../fluxion_smooth.h).

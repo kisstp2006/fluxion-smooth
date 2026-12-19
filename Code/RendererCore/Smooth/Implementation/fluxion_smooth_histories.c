@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* Each view's pictures kept from frame to frame: two of each, one read while
  * the other is drawn, swapped every frame. Made and let go of through the
  * caller's functions; found, as views are, by a scan of their keys. */

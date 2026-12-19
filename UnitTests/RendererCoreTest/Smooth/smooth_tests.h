@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 #ifndef SMOOTH_TESTS_H
 #define SMOOTH_TESTS_H
 #include <stdbool.h>

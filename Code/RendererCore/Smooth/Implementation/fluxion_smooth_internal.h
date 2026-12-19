@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* What the core's files share. They are one translation unit - see
  * fluxion_smooth_unit.c - so their functions are internal to it. */
 #ifndef FLUXION_SMOOTH_INTERNAL_H

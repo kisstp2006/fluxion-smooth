@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: BSD-2-Clause */
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
 /* The core as one translation unit: its functions internal to it, so the
  * compiler sees all of it at once. The header's inline functions are
  * compiled here once more as the library's symbols. */
